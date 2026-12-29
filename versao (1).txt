@@ -1,0 +1,4 @@
+1.0.4
+https://github.com/Nunezzs/Spotcify-Free/releases/download/v1.0.4/Spotyfree.exe
+346A21706CF76C672696AE68FFAA6453CB93242478A4679D5E313A5BB4526247
+Corrigido o erro na verificacao de atualizacao
